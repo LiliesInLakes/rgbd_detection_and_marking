@@ -1,0 +1,22 @@
+[console_scripts]
+alt_broadcaster = px4_teleop.visualization.alt_broadcaster:main
+baro_adapter = px4_teleop.rbl_ekf.baro_adapter:main
+collision_guard = px4_teleop.control.collision_guard:main
+dijkstra_planner = px4_teleop.nav.dijkstra_planner:main
+frontier_explorer = px4_teleop.nav.frontier_explorer:main
+global_costmap = px4_teleop.nav.global_costmap:main
+global_frontier_planner = px4_teleop.nav.global_frontier_planner:main
+gt_adapter = px4_teleop.visualization.gt_adapter:main
+local_costmap = px4_teleop.nav.local_costmap:main
+local_planner = px4_teleop.nav.local_planner:main
+manhattan_planner = px4_teleop.nav.manhattan_planner:main
+mode_manager = px4_teleop.control.mode_manager:main
+odom_broadcaster = px4_teleop.visualization.odom_broadcaster:main
+path_follower = px4_teleop.nav.path_follower:main
+slam_pose_adapter = px4_teleop.rbl_ekf.slam_pose_adapter:main
+stretch_metric = px4_teleop.estimation.stretch_metric:main
+teleop_joy_key = px4_teleop.control.teleop_joy_key:main
+teleop_key = px4_teleop.control.teleop_key:main
+tof_adapter = px4_teleop.rbl_ekf.tof_adapter:main
+waypoint_manager = px4_teleop.nav.waypoint_manager:main
+xy_feeder = px4_teleop.estimation.xy_feeder:main

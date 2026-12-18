@@ -1,0 +1,102 @@
+[0.000000] (-) TimerEvent: {}
+[0.002390] (px4_teleop) JobQueued: {'identifier': 'px4_teleop', 'dependencies': OrderedDict()}
+[0.002620] (px4_teleop) JobStarted: {'identifier': 'px4_teleop'}
+[0.099350] (-) TimerEvent: {}
+[0.200761] (-) TimerEvent: {}
+[0.302116] (-) TimerEvent: {}
+[0.403159] (-) TimerEvent: {}
+[0.512107] (-) TimerEvent: {}
+[0.617099] (-) TimerEvent: {}
+[0.721099] (-) TimerEvent: {}
+[0.825125] (-) TimerEvent: {}
+[0.839717] (px4_teleop) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspaces/NIDAR/build/px4_teleop/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/workspaces/NIDAR/build/px4_teleop', 'env': OrderedDict({'HOSTNAME': '7aee59d9924e', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-arm64/69047191fc427f2f92828279aae1d90d8eeda7ab/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LIBGL_ALWAYS_SOFTWARE': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-arm64/69047191fc427f2f92828279aae1d90d8eeda7ab/bin/helpers/browser.sh', 'HOME': '/home/avni', 'OLDPWD': '/home/avni/Micro-XRCE-DDS-Agent/build', 'TERM_PROGRAM_VERSION': '1.146.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-2272f18f-d0ed-467b-ac1c-87a8109a7e51.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-arm64/69047191fc427f2f92828279aae1d90d8eeda7ab/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-arm64/69047191fc427f2f92828279aae1d90d8eeda7ab/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/avni/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/workspaces/NIDAR/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-d9e6f458-6666-465f-a56f-bbf223fa6e56.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/vscode/vscode-server/bin/linux-arm64/69047191fc427f2f92828279aae1d90d8eeda7ab/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/avni/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-d9e6f458-6666-465f-a56f-bbf223fa6e56.sock"]', 'DISPLAY': ':1', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/avni/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-c936a56257b21b7d.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/home/avni/.vscode-server/data/User/workspaceStorage/2eb5baea614822056fd5010383b41ae2/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-605fc00e59.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-d9e6f458-6666-465f-a56f-bbf223fa6e56.sock', 'ROS_DOMAIN_ID': '42', 'AMENT_PREFIX_PATH': '/workspaces/NIDAR/install/px4_teleop:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/NIDAR/build/px4_teleop', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/NIDAR/build/px4_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages:/workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.926149] (-) TimerEvent: {}
+[1.032109] (-) TimerEvent: {}
+[1.053193] (px4_teleop) StdoutLine: {'line': b'running develop\n'}
+[1.133101] (-) TimerEvent: {}
+[1.144664] (px4_teleop) StdoutLine: {'line': b'running egg_info\n'}
+[1.152934] (px4_teleop) StdoutLine: {'line': b'writing px4_teleop.egg-info/PKG-INFO\n'}
+[1.154032] (px4_teleop) StdoutLine: {'line': b'writing dependency_links to px4_teleop.egg-info/dependency_links.txt\n'}
+[1.154819] (px4_teleop) StdoutLine: {'line': b'writing entry points to px4_teleop.egg-info/entry_points.txt\n'}
+[1.155430] (px4_teleop) StdoutLine: {'line': b'writing requirements to px4_teleop.egg-info/requires.txt\n'}
+[1.156120] (px4_teleop) StdoutLine: {'line': b'writing top-level names to px4_teleop.egg-info/top_level.txt\n'}
+[1.186483] (px4_teleop) StdoutLine: {'line': b"reading manifest file 'px4_teleop.egg-info/SOURCES.txt'\n"}
+[1.196483] (px4_teleop) StdoutLine: {'line': b"writing manifest file 'px4_teleop.egg-info/SOURCES.txt'\n"}
+[1.206213] (px4_teleop) StdoutLine: {'line': b'running build_ext\n'}
+[1.206842] (px4_teleop) StdoutLine: {'line': b'Creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4-teleop.egg-link (link to .)\n'}
+[1.208746] (px4_teleop) StdoutLine: {'line': b'Installing alt_broadcaster script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.210037] (px4_teleop) StdoutLine: {'line': b'Installing baro_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.210983] (px4_teleop) StdoutLine: {'line': b'Installing collision_guard script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.211857] (px4_teleop) StdoutLine: {'line': b'Installing dijkstra_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.212809] (px4_teleop) StdoutLine: {'line': b'Installing frontier_explorer script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.213811] (px4_teleop) StdoutLine: {'line': b'Installing global_costmap script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.214882] (px4_teleop) StdoutLine: {'line': b'Installing global_frontier_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.215779] (px4_teleop) StdoutLine: {'line': b'Installing gt_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.216883] (px4_teleop) StdoutLine: {'line': b'Installing local_costmap script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.217925] (px4_teleop) StdoutLine: {'line': b'Installing local_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.218773] (px4_teleop) StdoutLine: {'line': b'Installing manhattan_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.219828] (px4_teleop) StdoutLine: {'line': b'Installing mode_manager script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.221190] (px4_teleop) StdoutLine: {'line': b'Installing odom_broadcaster script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.222395] (px4_teleop) StdoutLine: {'line': b'Installing path_follower script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.223237] (px4_teleop) StdoutLine: {'line': b'Installing slam_pose_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.224066] (px4_teleop) StdoutLine: {'line': b'Installing stretch_metric script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.225128] (px4_teleop) StdoutLine: {'line': b'Installing teleop_joy_key script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.226076] (px4_teleop) StdoutLine: {'line': b'Installing teleop_key script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.226828] (px4_teleop) StdoutLine: {'line': b'Installing tof_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.227680] (px4_teleop) StdoutLine: {'line': b'Installing waypoint_manager script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.228671] (px4_teleop) StdoutLine: {'line': b'Installing xy_feeder script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop\n'}
+[1.230027] (px4_teleop) StdoutLine: {'line': b'\n'}
+[1.230661] (px4_teleop) StdoutLine: {'line': b'Installed /workspaces/NIDAR/build/px4_teleop\n'}
+[1.231414] (px4_teleop) StdoutLine: {'line': b'running symlink_data\n'}
+[1.232128] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/resource/px4_teleop -> /workspaces/NIDAR/install/px4_teleop/share/ament_index/resource_index/packages\n'}
+[1.232727] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/package.xml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop\n'}
+[1.233184] (-) TimerEvent: {}
+[1.233417] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/bringup.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.234121] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/safety.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.234774] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/slam.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.235459] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/bridge.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.236040] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/rbl_ekf.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.236635] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/harness.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.237186] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/teleop.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.237808] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/sim.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.238663] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/localization.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.239487] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/costmap.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.240363] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/nav.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch\n'}
+[1.240934] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/empty.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds\n'}
+[1.241605] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/my_maze_closed.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds\n'}
+[1.242282] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/robocon_maze.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds\n'}
+[1.242880] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/my_maze.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds\n'}
+[1.243566] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/Maze.mtl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes\n'}
+[1.244245] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/Maze.SLDPRT -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes\n'}
+[1.244951] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/my_arena.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes\n'}
+[1.245519] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/Maze.obj -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes\n'}
+[1.246117] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/gz_bridge.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.246771] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/rbl_ekf.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.247556] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/slam_config.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.248278] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/nav_planning.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.253466] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/setup.rviz -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.255802] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/costmap.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.256879] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/collision_guard.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.258366] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/config/scan_filter.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config\n'}
+[1.259240] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/LICENSE -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500\n'}
+[1.259983] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/model.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500\n'}
+[1.260682] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/model.config -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500\n'}
+[1.261407] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/NXP-HGD-CF.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes\n'}
+[1.262066] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/1345_prop_cw.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes\n'}
+[1.263401] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/5010Base.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes\n'}
+[1.265266] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/1345_prop_ccw.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes\n'}
+[1.266214] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/CF.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes\n'}
+[1.267435] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/5010Bell.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes\n'}
+[1.268342] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/materials/textures/nxp.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures\n'}
+[1.269121] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/materials/textures/rd.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures\n'}
+[1.270089] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/materials/textures/CF.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures\n'}
+[1.270935] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/4.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails\n'}
+[1.272021] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/5.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails\n'}
+[1.273101] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/2.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails\n'}
+[1.275201] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/3.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails\n'}
+[1.276793] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/1.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails\n'}
+[1.277732] (px4_teleop) StdoutLine: {'line': b'symbolically linking /workspaces/NIDAR/build/px4_teleop/ext_romfs/init.d-posix/airframes/9000_custom_x500 -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/ext_romfs/init.d-posix/airframes\n'}
+[1.324222] (px4_teleop) CommandEnded: {'returncode': 0}
+[1.334130] (-) TimerEvent: {}
+[1.359001] (px4_teleop) JobEnded: {'identifier': 'px4_teleop', 'rc': 0}
+[1.362161] (-) EventReactorShutdown: {}

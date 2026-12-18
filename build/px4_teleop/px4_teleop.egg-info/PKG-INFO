@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: px4-teleop
+Version: 0.0.0
+Summary: TODO: Package description
+Maintainer: adios
+Maintainer-email: 93179417+adios-07@users.noreply.github.com
+License: MIT
+Provides-Extra: test

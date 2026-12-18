@@ -1,0 +1,203 @@
+running develop
+Removing /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4-teleop.egg-link (link to .)
+running egg_info
+writing ../../build/px4_teleop/px4_teleop.egg-info/PKG-INFO
+writing dependency_links to ../../build/px4_teleop/px4_teleop.egg-info/dependency_links.txt
+writing entry points to ../../build/px4_teleop/px4_teleop.egg-info/entry_points.txt
+writing requirements to ../../build/px4_teleop/px4_teleop.egg-info/requires.txt
+writing top-level names to ../../build/px4_teleop/px4_teleop.egg-info/top_level.txt
+reading manifest file '../../build/px4_teleop/px4_teleop.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/px4_teleop/px4_teleop.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspaces/NIDAR/build/px4_teleop/build
+creating /workspaces/NIDAR/build/px4_teleop/build/lib
+creating /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop
+copying px4_teleop/__init__.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop
+creating /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization
+copying px4_teleop/visualization/__init__.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization
+copying px4_teleop/visualization/alt_broadcaster.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization
+copying px4_teleop/visualization/odom_broadcaster.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization
+copying px4_teleop/visualization/gt_adapter.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization
+creating /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf
+copying px4_teleop/rbl_ekf/baro_adapter.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf
+copying px4_teleop/rbl_ekf/__init__.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf
+copying px4_teleop/rbl_ekf/tof_adapter.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf
+copying px4_teleop/rbl_ekf/slam_pose_adapter.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf
+creating /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common
+copying px4_teleop/common/costmap.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common
+copying px4_teleop/common/transforms.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common
+copying px4_teleop/common/occgrid.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common
+copying px4_teleop/common/__init__.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common
+copying px4_teleop/common/path.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common
+copying px4_teleop/common/colour.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common
+creating /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/estimation
+copying px4_teleop/estimation/stretch_metric.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/estimation
+copying px4_teleop/estimation/__init__.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/estimation
+copying px4_teleop/estimation/xy_feeder.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/estimation
+creating /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/path_follower.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/local_costmap.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/local_planner.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/global_costmap.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/manhattan_planner.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/__init__.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/waypoint_manager.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/frontier_explorer.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/dijkstra_planner.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+copying px4_teleop/nav/global_frontier_planner.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav
+creating /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control
+copying px4_teleop/control/teleop_joy_key.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control
+copying px4_teleop/control/collision_guard.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control
+copying px4_teleop/control/__init__.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control
+copying px4_teleop/control/teleop_key.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control
+copying px4_teleop/control/mode_manager.py -> /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control
+running install
+running install_lib
+creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop
+creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization/__init__.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization/alt_broadcaster.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization/odom_broadcaster.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/visualization/gt_adapter.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization
+creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf/baro_adapter.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf/__init__.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf/tof_adapter.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/rbl_ekf/slam_pose_adapter.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/__init__.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop
+creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common/costmap.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common/transforms.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common/occgrid.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common/__init__.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common/path.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/common/colour.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common
+creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/estimation
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/estimation/stretch_metric.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/estimation
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/estimation/__init__.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/estimation
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/estimation/xy_feeder.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/estimation
+creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/path_follower.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/local_costmap.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/local_planner.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/global_costmap.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/manhattan_planner.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/__init__.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/waypoint_manager.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/frontier_explorer.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/dijkstra_planner.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/nav/global_frontier_planner.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav
+creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control/teleop_joy_key.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control/collision_guard.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control/__init__.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control/teleop_key.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control
+copying /workspaces/NIDAR/build/px4_teleop/build/lib/px4_teleop/control/mode_manager.py -> /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization/alt_broadcaster.py to alt_broadcaster.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization/odom_broadcaster.py to odom_broadcaster.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/visualization/gt_adapter.py to gt_adapter.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf/baro_adapter.py to baro_adapter.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf/tof_adapter.py to tof_adapter.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/rbl_ekf/slam_pose_adapter.py to slam_pose_adapter.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common/costmap.py to costmap.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common/transforms.py to transforms.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common/occgrid.py to occgrid.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common/path.py to path.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/common/colour.py to colour.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/estimation/stretch_metric.py to stretch_metric.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/estimation/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/estimation/xy_feeder.py to xy_feeder.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/path_follower.py to path_follower.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/local_costmap.py to local_costmap.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/local_planner.py to local_planner.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/global_costmap.py to global_costmap.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/manhattan_planner.py to manhattan_planner.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/waypoint_manager.py to waypoint_manager.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/frontier_explorer.py to frontier_explorer.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/dijkstra_planner.py to dijkstra_planner.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/nav/global_frontier_planner.py to global_frontier_planner.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control/teleop_joy_key.py to teleop_joy_key.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control/collision_guard.py to collision_guard.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control/teleop_key.py to teleop_key.cpython-312.pyc
+byte-compiling /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop/control/mode_manager.py to mode_manager.cpython-312.pyc
+running install_data
+copying resource/px4_teleop -> /workspaces/NIDAR/install/px4_teleop/share/ament_index/resource_index/packages
+copying package.xml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop
+copying launch/bringup.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/safety.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/slam.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/bridge.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/rbl_ekf.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/harness.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/teleop.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/sim.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/localization.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/costmap.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying launch/nav.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+copying worlds/empty.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+copying worlds/my_maze_closed.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+copying worlds/robocon_maze.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+copying worlds/my_maze.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+copying meshes/Maze.mtl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+copying meshes/Maze.SLDPRT -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+copying meshes/my_arena.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+copying meshes/Maze.obj -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+copying config/gz_bridge.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying config/rbl_ekf.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying config/slam_config.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying config/nav_planning.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying config/setup.rviz -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying config/costmap.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying config/collision_guard.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying config/scan_filter.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+copying models/custom_x500/LICENSE -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500
+copying models/custom_x500/model.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500
+copying models/custom_x500/model.config -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500
+copying models/custom_x500/meshes/NXP-HGD-CF.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+copying models/custom_x500/meshes/1345_prop_cw.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+copying models/custom_x500/meshes/5010Base.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+copying models/custom_x500/meshes/1345_prop_ccw.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+copying models/custom_x500/meshes/CF.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+copying models/custom_x500/meshes/5010Bell.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+copying models/custom_x500/materials/textures/nxp.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures
+copying models/custom_x500/materials/textures/rd.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures
+copying models/custom_x500/materials/textures/CF.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures
+copying models/custom_x500/thumbnails/4.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+copying models/custom_x500/thumbnails/5.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+copying models/custom_x500/thumbnails/2.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+copying models/custom_x500/thumbnails/3.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+copying models/custom_x500/thumbnails/1.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+copying ext_romfs/init.d-posix/airframes/9000_custom_x500 -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/ext_romfs/init.d-posix/airframes
+running install_egg_info
+Copying ../../build/px4_teleop/px4_teleop.egg-info to /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4_teleop-0.0.0-py3.12.egg-info
+running install_scripts
+Installing alt_broadcaster script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing baro_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing collision_guard script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing dijkstra_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing frontier_explorer script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing global_costmap script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing global_frontier_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing gt_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing local_costmap script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing local_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing manhattan_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing mode_manager script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing odom_broadcaster script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing path_follower script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing slam_pose_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing stretch_metric script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing teleop_joy_key script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing teleop_key script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing tof_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing waypoint_manager script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+Installing xy_feeder script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+writing list of installed files to '/workspaces/NIDAR/build/px4_teleop/install.log'

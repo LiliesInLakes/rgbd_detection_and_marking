@@ -1,0 +1,198 @@
+[0.098s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.099s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=10, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff83458ad0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff834583e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff834583e0>>, mixin_verb=('build',))
+[0.191s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.191s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.193s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces/NIDAR'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extensions ['ignore', 'ignore_ament_install']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extension 'ignore'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extension 'ignore_ament_install'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extensions ['colcon_pkg']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extension 'colcon_pkg'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extensions ['colcon_meta']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extension 'colcon_meta'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extensions ['ros']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/Nidar_PX4_Sim) by extension 'ros'
+[0.261s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Nidar_PX4_Sim' with type 'ros.ament_python' and name 'px4_teleop'
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'cmake_args' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'cmake_target' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'cmake_clean_cache' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'cmake_clean_first' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'cmake_force_configure' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'ament_cmake_args' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'catkin_cmake_args' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'px4_teleop' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.283s] DEBUG:colcon.colcon_core.verb:Building package 'px4_teleop' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/NIDAR/build/px4_teleop', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/NIDAR/install/px4_teleop', 'merge_install': False, 'path': '/workspaces/NIDAR/src/Nidar_PX4_Sim', 'symlink_install': True, 'test_result_base': None}
+[0.283s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.284s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.285s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspaces/NIDAR/src/Nidar_PX4_Sim' with build type 'ament_python'
+[0.285s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_teleop', 'ament_prefix_path')
+[0.287s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.288s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/hook/ament_prefix_path.ps1'
+[0.289s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/hook/ament_prefix_path.dsv'
+[0.290s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/hook/ament_prefix_path.sh'
+[0.291s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.291s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.486s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspaces/NIDAR/src/Nidar_PX4_Sim'
+[0.486s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.486s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.857s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build, install_scripts, alias, build_ext, bdist_dumb, setopt, upload_docs, register, sdist, install_data, bdist_rpm, build_py, check, egg_info, develop, bdist_egg, install_headers, saveopts, editable_wheel, clean, build_clib, easy_install, build_scripts, install_lib, test, install_egg_info, bdist_wheel, symlink_data, dist_info, install, upload, bdist, rotate
+[1.082s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --optimize, --no-user-cfg, --install-layout, --upgrade, --version, --build-directory, --multi-version, --script-dir, --dry-run, --site-dirs, --prefix, --exclude-scripts, --no-deps, --index-url, --zip-ok, --record, --editable, --uninstall, --always-copy, --user, --egg-path, --verbose, --find-links, --allow-hosts, --always-unzip, --quiet, --force-installation-into-system-dir, --install-dir, --local-snapshots-ok, --help, --no-find-links
+[1.101s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/ament_index/resource_index/packages/px4_teleop
+[1.101s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/package.xml
+[1.102s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/bringup.launch.py
+[1.102s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/safety.launch.py
+[1.102s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/slam.launch.py
+[1.102s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/bridge.launch.py
+[1.102s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/rbl_ekf.launch.py
+[1.103s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/harness.launch.py
+[1.103s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/teleop.launch.py
+[1.103s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/sim.launch.py
+[1.103s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/localization.launch.py
+[1.103s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/costmap.launch.py
+[1.103s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch/nav.launch.py
+[1.104s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds/empty.sdf
+[1.104s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds/my_maze_closed.sdf
+[1.104s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds/robocon_maze.sdf
+[1.104s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds/my_maze.sdf
+[1.104s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes/Maze.mtl
+[1.104s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes/Maze.SLDPRT
+[1.104s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes/my_arena.stl
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes/Maze.obj
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/gz_bridge.yaml
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/rbl_ekf.yaml
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/slam_config.yaml
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/nav_planning.yaml
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/setup.rviz
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/costmap.yaml
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/collision_guard.yaml
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config/scan_filter.yaml
+[1.105s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/LICENSE
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/model.sdf
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/model.config
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes/NXP-HGD-CF.dae
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes/1345_prop_cw.stl
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes/5010Base.dae
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes/1345_prop_ccw.stl
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes/CF.png
+[1.106s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes/5010Bell.dae
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures/nxp.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures/rd.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures/CF.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails/4.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails/5.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails/2.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails/3.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails/1.png
+[1.107s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/ext_romfs/init.d-posix/airframes/9000_custom_x500
+[1.109s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/alt_broadcaster
+[1.109s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/baro_adapter
+[1.109s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/collision_guard
+[1.109s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/dijkstra_planner
+[1.109s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/frontier_explorer
+[1.109s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/global_costmap
+[1.110s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/global_frontier_planner
+[1.110s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/gt_adapter
+[1.110s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/local_costmap
+[1.110s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/local_planner
+[1.110s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/manhattan_planner
+[1.110s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/mode_manager
+[1.110s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/odom_broadcaster
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/path_follower
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/slam_pose_adapter
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/stretch_metric
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/teleop_joy_key
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/teleop_key
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/tof_adapter
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/waypoint_manager
+[1.111s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop/xy_feeder
+[1.130s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/NIDAR/build/px4_teleop': PYTHONPATH=/workspaces/NIDAR/build/px4_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspaces/NIDAR/build/px4_teleop/build --no-deps symlink_data --force
+[1.609s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_teleop', 'pythonpath_develop')
+[1.609s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/NIDAR/build/px4_teleop/share/px4_teleop/hook/pythonpath_develop.ps1'
+[1.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/NIDAR/build/px4_teleop' returned '0': PYTHONPATH=/workspaces/NIDAR/build/px4_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspaces/NIDAR/build/px4_teleop/build --no-deps symlink_data --force
+[1.611s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/NIDAR/build/px4_teleop/share/px4_teleop/hook/pythonpath_develop.dsv'
+[1.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/NIDAR/build/px4_teleop/share/px4_teleop/hook/pythonpath_develop.sh'
+[1.616s] Level 1:colcon.colcon_core.environment:checking '/workspaces/NIDAR/install/px4_teleop' for CMake module files
+[1.619s] Level 1:colcon.colcon_core.environment:checking '/workspaces/NIDAR/install/px4_teleop' for CMake config files
+[1.632s] Level 1:colcon.colcon_core.environment:checking '/workspaces/NIDAR/install/px4_teleop/lib'
+[1.632s] Level 1:colcon.colcon_core.environment:checking '/workspaces/NIDAR/install/px4_teleop/bin'
+[1.632s] Level 1:colcon.colcon_core.environment:checking '/workspaces/NIDAR/install/px4_teleop/lib/pkgconfig/px4_teleop.pc'
+[1.633s] Level 1:colcon.colcon_core.environment:checking '/workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages'
+[1.633s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_teleop', 'pythonpath')
+[1.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/hook/pythonpath.ps1'
+[1.634s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/hook/pythonpath.dsv'
+[1.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/hook/pythonpath.sh'
+[1.637s] Level 1:colcon.colcon_core.environment:checking '/workspaces/NIDAR/install/px4_teleop/bin'
+[1.637s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_teleop)
+[1.637s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/package.ps1'
+[1.639s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/package.dsv'
+[1.641s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/package.sh'
+[1.642s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/package.bash'
+[1.642s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/NIDAR/install/px4_teleop/share/px4_teleop/package.zsh'
+[1.643s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/NIDAR/install/px4_teleop/share/colcon-core/packages/px4_teleop)
+[1.644s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.644s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.644s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.645s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.653s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.653s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.653s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.653s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.660s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[1.662s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.662s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/NIDAR/install/local_setup.ps1'
+[1.664s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/NIDAR/install/_local_setup_util_ps1.py'
+[1.666s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/NIDAR/install/setup.ps1'
+[1.669s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/NIDAR/install/local_setup.sh'
+[1.670s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/NIDAR/install/_local_setup_util_sh.py'
+[1.672s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/NIDAR/install/setup.sh'
+[1.673s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/NIDAR/install/local_setup.bash'
+[1.674s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/NIDAR/install/setup.bash'
+[1.675s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/NIDAR/install/local_setup.zsh'
+[1.676s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/NIDAR/install/setup.zsh'

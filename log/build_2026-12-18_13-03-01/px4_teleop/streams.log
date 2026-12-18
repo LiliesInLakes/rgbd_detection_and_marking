@@ -1,0 +1,102 @@
+[0.395s] Invoking command in '/workspaces/NIDAR/build/px4_teleop': PYTHONPATH=/workspaces/NIDAR/build/px4_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspaces/NIDAR/build/px4_teleop/build --no-deps symlink_data
+[0.491s] running develop
+[0.534s] running egg_info
+[0.535s] creating px4_teleop.egg-info
+[0.538s] writing px4_teleop.egg-info/PKG-INFO
+[0.539s] writing dependency_links to px4_teleop.egg-info/dependency_links.txt
+[0.540s] writing entry points to px4_teleop.egg-info/entry_points.txt
+[0.540s] writing requirements to px4_teleop.egg-info/requires.txt
+[0.541s] writing top-level names to px4_teleop.egg-info/top_level.txt
+[0.541s] writing manifest file 'px4_teleop.egg-info/SOURCES.txt'
+[0.562s] reading manifest file 'px4_teleop.egg-info/SOURCES.txt'
+[0.567s] writing manifest file 'px4_teleop.egg-info/SOURCES.txt'
+[0.572s] running build_ext
+[0.573s] Creating /workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages/px4-teleop.egg-link (link to .)
+[0.574s] Installing alt_broadcaster script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.575s] Installing baro_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.576s] Installing collision_guard script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.577s] Installing dijkstra_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.578s] Installing frontier_explorer script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.579s] Installing global_costmap script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.580s] Installing global_frontier_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.581s] Installing gt_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.582s] Installing local_costmap script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.583s] Installing local_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.584s] Installing manhattan_planner script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.584s] Installing mode_manager script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.585s] Installing odom_broadcaster script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.585s] Installing path_follower script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.586s] Installing slam_pose_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.586s] Installing stretch_metric script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.587s] Installing teleop_joy_key script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.587s] Installing teleop_key script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.588s] Installing tof_adapter script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.589s] Installing waypoint_manager script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.589s] Installing xy_feeder script to /workspaces/NIDAR/install/px4_teleop/lib/px4_teleop
+[0.590s] 
+[0.590s] Installed /workspaces/NIDAR/build/px4_teleop
+[0.590s] running symlink_data
+[0.591s] creating /workspaces/NIDAR/install/px4_teleop/share/ament_index
+[0.591s] creating /workspaces/NIDAR/install/px4_teleop/share/ament_index/resource_index
+[0.591s] creating /workspaces/NIDAR/install/px4_teleop/share/ament_index/resource_index/packages
+[0.591s] symbolically linking /workspaces/NIDAR/build/px4_teleop/resource/px4_teleop -> /workspaces/NIDAR/install/px4_teleop/share/ament_index/resource_index/packages
+[0.592s] symbolically linking /workspaces/NIDAR/build/px4_teleop/package.xml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop
+[0.592s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.592s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/bringup.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.592s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/safety.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.593s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/slam.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.593s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/bridge.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.593s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/rbl_ekf.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.593s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/harness.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.594s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/teleop.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.594s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/sim.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.594s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/localization.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.595s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/costmap.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.595s] symbolically linking /workspaces/NIDAR/build/px4_teleop/launch/nav.launch.py -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/launch
+[0.595s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+[0.595s] symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/empty.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+[0.596s] symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/my_maze_closed.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+[0.596s] symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/robocon_maze.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+[0.596s] symbolically linking /workspaces/NIDAR/build/px4_teleop/worlds/my_maze.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/worlds
+[0.597s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+[0.597s] symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/Maze.mtl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+[0.597s] symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/Maze.SLDPRT -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+[0.597s] symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/my_arena.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+[0.598s] symbolically linking /workspaces/NIDAR/build/px4_teleop/meshes/Maze.obj -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/meshes
+[0.598s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.598s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/gz_bridge.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.598s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/rbl_ekf.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.599s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/slam_config.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.599s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/nav_planning.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.599s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/setup.rviz -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.600s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/costmap.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.600s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/collision_guard.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.600s] symbolically linking /workspaces/NIDAR/build/px4_teleop/config/scan_filter.yaml -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/config
+[0.601s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models
+[0.601s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500
+[0.601s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/LICENSE -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500
+[0.601s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/model.sdf -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500
+[0.602s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/model.config -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500
+[0.602s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+[0.602s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/NXP-HGD-CF.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+[0.603s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/1345_prop_cw.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+[0.603s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/5010Base.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+[0.603s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/1345_prop_ccw.stl -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+[0.603s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/CF.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+[0.604s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/meshes/5010Bell.dae -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/meshes
+[0.604s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials
+[0.605s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures
+[0.605s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/materials/textures/nxp.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures
+[0.605s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/materials/textures/rd.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures
+[0.606s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/materials/textures/CF.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/materials/textures
+[0.606s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+[0.606s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/4.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+[0.607s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/5.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+[0.607s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/2.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+[0.607s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/3.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+[0.608s] symbolically linking /workspaces/NIDAR/build/px4_teleop/models/custom_x500/thumbnails/1.png -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/models/custom_x500/thumbnails
+[0.608s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/ext_romfs
+[0.608s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/ext_romfs/init.d-posix
+[0.609s] creating /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/ext_romfs/init.d-posix/airframes
+[0.609s] symbolically linking /workspaces/NIDAR/build/px4_teleop/ext_romfs/init.d-posix/airframes/9000_custom_x500 -> /workspaces/NIDAR/install/px4_teleop/share/px4_teleop/ext_romfs/init.d-posix/airframes
+[0.623s] Invoked command in '/workspaces/NIDAR/build/px4_teleop' returned '0': PYTHONPATH=/workspaces/NIDAR/build/px4_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/NIDAR/install/px4_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspaces/NIDAR/build/px4_teleop/build --no-deps symlink_data
