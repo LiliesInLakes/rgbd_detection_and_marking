@@ -1,1 +1,0 @@
-/workspaces/NIDAR/src/Nidar_PX4_Sim/launch/rbl_ekf.launch.py

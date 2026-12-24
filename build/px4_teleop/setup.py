@@ -1,1 +1,0 @@
-/workspaces/NIDAR/src/Nidar_PX4_Sim/setup.py
