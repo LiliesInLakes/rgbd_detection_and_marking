@@ -1,0 +1,24 @@
+[workspace]
+name = "rosenv"
+channels = ["robostack-jazzy", "conda-forge"]
+platforms = ["osx-arm64"]
+
+[system-requirements]
+macos = "14.0"
+
+[dependencies]
+python = "3.12.*"
+ros-jazzy-desktop = "*"
+ros-jazzy-ros-gz = "*"
+ros-jazzy-cv-bridge = "*"
+colcon-common-extensions = "*"
+compilers = "*"
+cmake = "*"
+ninja = "*"
+ogre-next = ">=2.3.3,<3"
+
+[activation.env]
+GZ_IP = "127.0.0.1"
+
+[pypi-dependencies]
+ultralytics = ">=8.4.255, <9"
