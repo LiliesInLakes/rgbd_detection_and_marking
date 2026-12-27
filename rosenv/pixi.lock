@@ -199,6 +199,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/gfortran-15.3.0-h500d687_10.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/gfortran_impl_osx-arm64-15.3.0-hc97e033_10.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/giflib-6.1.3-h74c22ad_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/git-2.56.0-pl5440h66f49b9_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/glew-2.3.0-h1157876_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/glfw-3.5.1-hbfe8426_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/glib-2.90.0-h37000cc_0.conda
@@ -426,6 +427,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/pcl-1.15.1-he71659a_15.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/pcre-8.45-hbdafb3b_0.tar.bz2
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/pcre2-10.47-he63d830_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/perl-5.44.0-1_hb001647_perl5.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/pillow-13.0.0-py312h20572eb_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/pixman-0.46.4-h784d473_3.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/pkg-config-0.29.2-he0b766d_1013.conda
@@ -510,8 +512,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/zstd-1.5.7-hf451053_7.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/zziplib-0.13.69-h57f5043_2.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-cv-bridge-4.1.0-h60d57d3_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-depth-image-proc-5.0.13-h60d57d3_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-desktop-0.11.0-h60d57d3_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-image-geometry-4.1.0-h60d57d3_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-image-proc-5.0.13-h60d57d3_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-message-filters-4.11.17-h60d57d3_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-ros-gz-1.0.24-h60d57d3_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-teleop-twist-keyboard-2.4.1-h60d57d3_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-vision-msgs-4.1.1-h60d57d3_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-action-msgs-2.0.4-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-action-tutorials-cpp-0.33.11-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-action-tutorials-interfaces-0.33.11-np2py312h3d3361c_25.conda
@@ -563,6 +571,7 @@ environments:
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-ament-xmllint-0.17.5-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-angles-1.16.1-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-builtin-interfaces-2.0.4-np2py312h3d3361c_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-camera-calibration-parsers-5.1.8-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-class-loader-2.7.1-np2py312h6fbb871_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-common-interfaces-5.3.8-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-composition-0.33.11-np2py312h3d3361c_25.conda
@@ -575,6 +584,7 @@ environments:
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-demo-nodes-cpp-0.33.11-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-demo-nodes-cpp-native-0.33.11-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-demo-nodes-py-0.33.11-np2py312h3d3361c_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-depth-image-proc-5.0.13-np2py312h8dd43da_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-depthimage-to-laserscan-2.5.1-np2py312h8dd43da_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-desktop-0.11.0-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-diagnostic-msgs-5.3.8-np2py312h3d3361c_25.conda
@@ -630,6 +640,7 @@ environments:
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-iceoryx-hoofs-2.95.8-py312h3dea895_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-iceoryx-posh-2.95.8-py312h3dea895_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-image-geometry-4.1.0-np2py312h8dd43da_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-image-proc-5.0.13-np2py312h8dd43da_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-image-tools-0.33.11-np2py312h8dd43da_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-image-transport-5.1.8-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-image-transport-plugins-4.0.7-np2py312h3d3361c_25.conda
@@ -829,6 +840,7 @@ environments:
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-tinyxml2-vendor-0.9.2-np2py312h4821590_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-topic-monitor-0.33.11-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-tracetools-8.2.6-np2py312h3d3361c_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-tracetools-image-pipeline-5.0.13-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-trajectory-msgs-5.3.8-np2py312h3d3361c_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-turtlesim-1.8.4-np2py312hdb0c022_25.conda
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-type-description-interfaces-2.0.4-np2py312h3d3361c_25.conda
@@ -846,6 +858,7 @@ environments:
       - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-zstd-vendor-0.26.11-np2py312h849b6f6_25.conda
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/3f/48/770b7e475caf871f92b32766035e76da96aa074a9ca8da88970b3eeba557/mavsdk-3.17.4-py3-none-macosx_14_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/41/ed/a9a6cb555299e264ba1ecee14b28925fb2011ae865518a8a31ad5b4adcd0/ultralytics_thop-2.2.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/49/6e/76d72087c67ba996c31e90b29ddeed563a29e9b334c4eccaeed9e3ccd227/torch-2.16.0-cp312-cp312-macosx_14_0_arm64.whl
@@ -863,6 +876,7 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a2/f0/d6613774d86fbf6d145751d43c59875e47a6f9f17daee0aef173bd36d90e/markupsafe-3.0.4-cp312-cp312-macosx_11_0_arm64.whl
+      - pypi: https://files.pythonhosted.org/packages/a7/a6/ea59e7fc4b80711aa1ca442346c377749495905a92b00eeaf8d4a1af6cd3/grpcio-1.86.1-cp312-cp312-macosx_11_0_universal2.whl
       - pypi: https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c6/3b/df144a2ee54de30605fb046b80c5948dca47499383e5efecfbca3c46c2f7/charset_normalizer-3.5.3-cp312-cp312-macosx_10_13_universal2.whl
 packages:
@@ -3536,6 +3550,26 @@ packages:
     - giflib >=6.1.3,<6.2.0a0
   size: 82055
   timestamp: 1788948759889
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/git-2.56.0-pl5440h66f49b9_0.conda
+  sha256: 2faaa571f7da2dd0b17f54ddb8a0437c9bde290af2202257c75ba73889819975
+  md5: 6db3fc839adc5feaab1f255179a1d39f
+  depends:
+  - __osx >=11.0
+  - libcurl >=8.22.0,<9.0a0
+  - libexpat >=2.8.5,<3.0a0
+  - libiconv >=1.18,<2.0a0
+  - libintl >=0.25.1,<1.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - openssl >=3.5.8,<4.0a0
+  - pcre2 >=10.47,<10.48.0a0
+  - perl 5.*
+  constrains:
+  - __osx >=11.0
+  license: GPL-2.0-or-later and LGPL-2.1-or-later
+  purls: []
+  run_exports: {}
+  size: 13480930
+  timestamp: 1790670419099
 - conda: https://conda.anaconda.org/conda-forge/osx-arm64/glew-2.3.0-h1157876_1.conda
   sha256: 540585991f4b4373d1fb8fcc08aeb900dcc81b17bac69ba5d7ca23a3e5921f67
   md5: be22f5cacee1f0cd6875d504fa85449c
@@ -7390,6 +7424,21 @@ packages:
     - pcre2 >=10.47,<10.48.0a0
   size: 851704
   timestamp: 1787294559157
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/perl-5.44.0-1_hb001647_perl5.conda
+  build_number: 1
+  sha256: d68a8d9a8f329e46920d7750b495f613e093fa40736d00a227b727f5898804bb
+  md5: 1aeb812a899f42e319056e1bafafbd33
+  depends:
+  - __osx >=11.0
+  license: GPL-1.0-or-later OR Artistic-1.0-Perl
+  purls: []
+  run_exports:
+    weak:
+    - perl >=5.44.0,<5.45.0a0
+    noarch:
+    - perl >=5.44.0,<6.0a0
+  size: 10327598
+  timestamp: 1790621195432
 - conda: https://conda.anaconda.org/conda-forge/osx-arm64/pillow-13.0.0-py312h20572eb_1.conda
   sha256: b22c5b96cc82b3b1a652b6014e0df4333b055db033b415506667cf5ebf35116a
   md5: 3002886a5ac47b048c9a4779c53df339
@@ -8757,6 +8806,13 @@ packages:
   - ros2-cv-bridge ==4.1.0
   size: 1996
   timestamp: 1791438054653
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-depth-image-proc-5.0.13-h60d57d3_25.conda
+  sha256: a9d39de262147a2f2c9e0fb1d9a26caa9ae9024c8a4e4e31bdbdceb35ce57775
+  md5: b77c9c89e064437bed21010689256d94
+  depends:
+  - ros2-depth-image-proc ==5.0.13
+  size: 2039
+  timestamp: 1791444517491
 - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-desktop-0.11.0-h60d57d3_25.conda
   sha256: 5e4d8c69011902a51ad086a4a787adf2411680767504ec6c347cfe1d40eaa34a
   md5: a5935e619068dd69aabd20654141e4a2
@@ -8764,6 +8820,27 @@ packages:
   - ros2-desktop ==0.11.0
   size: 1999
   timestamp: 1791453519246
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-image-geometry-4.1.0-h60d57d3_25.conda
+  sha256: 73255c9c3e12983e93f731232196fcb08b55836f9b5b1b58ec9f9d7250ad4029
+  md5: 972e1e2550a1e749d3c87b4fd3529fd3
+  depends:
+  - ros2-image-geometry ==4.1.0
+  size: 2026
+  timestamp: 1791438051531
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-image-proc-5.0.13-h60d57d3_25.conda
+  sha256: 4dfe30064b6f954258eb31c7a116fe3168a41e1ab3127982ef17857bf6da968a
+  md5: 6bc80ce533bec09bb785fd9c9fbb52db
+  depends:
+  - ros2-image-proc ==5.0.13
+  size: 2007
+  timestamp: 1791443106519
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-message-filters-4.11.17-h60d57d3_25.conda
+  sha256: b0d441da2189c251470df0271f8d44836f4604bb06d887baaa13943471b84d34
+  md5: da7e5ccb31f65fd7c3f7efc8bd4ef20c
+  depends:
+  - ros2-message-filters ==4.11.17
+  size: 2034
+  timestamp: 1791439402478
 - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-ros-gz-1.0.24-h60d57d3_25.conda
   sha256: 8c7d12b0aa228e120af1d38ebe99310706ad881c4b30070b113840c71ba248f1
   md5: ec64d75c17ff6ca4ac9afc52dbc983fb
@@ -8771,6 +8848,20 @@ packages:
   - ros2-ros-gz ==1.0.24
   size: 1983
   timestamp: 1791448744899
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-teleop-twist-keyboard-2.4.1-h60d57d3_25.conda
+  sha256: 08f4fd0cf66541083634ea1886b82a4b4abc7afd057be897efe340a010baffd6
+  md5: 825576855532a86c2e9665338af6ea9c
+  depends:
+  - ros2-teleop-twist-keyboard ==2.4.1
+  size: 2056
+  timestamp: 1791437449367
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros-jazzy-vision-msgs-4.1.1-h60d57d3_25.conda
+  sha256: 03a58d16af9b3cfc1cbd48165a671b49162493c63999305b93c2622ffc84de73
+  md5: 24475ad1d02bc00ae00c0b08db7e063a
+  depends:
+  - ros2-vision-msgs ==4.1.1
+  size: 2005
+  timestamp: 1791437447661
 - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-action-msgs-2.0.4-np2py312h3d3361c_25.conda
   sha256: 28a69c047528b0dcfb5817b7e27403739289f62dfdd906ae301b987769fe59ad
   md5: 1e32f47e4f8b44f54a17e4bbd55d52a3
@@ -9654,6 +9745,24 @@ packages:
   license: Apache-2.0
   size: 79894
   timestamp: 1791433407169
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-camera-calibration-parsers-5.1.8-np2py312h3d3361c_25.conda
+  sha256: 4e37e645434a61ce8f86d5f6248f7647cc14e3e7b6a6b74c2e3afb59c794f034
+  md5: 41a4982743f77cfcc81056fc34ba31a8
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rclcpp
+  - ros2-ros-workspace
+  - ros2-sensor-msgs
+  - ros2-yaml-cpp-vendor
+  - libcxx >=21
+  - __osx >=14.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: BSD-3-Clause
+  size: 90072
+  timestamp: 1791437481611
 - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-class-loader-2.7.1-np2py312h6fbb871_25.conda
   sha256: 6f00033645e25200dd27a2e232f5fa501ffd6f9198857d6d4250e0ce1181076e
   md5: 102234c72aa3d7959a013c1d3179f924
@@ -9899,6 +10008,37 @@ packages:
   license: Apache-2.0
   size: 44848
   timestamp: 1791435518746
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-depth-image-proc-5.0.13-np2py312h8dd43da_25.conda
+  sha256: e3f2c96d40f5bfc1ee78189d5abace6baf61c63bddbe11b9ae50ab5aa1d293eb
+  md5: 6e631b8cdc4a7b05f5899d4f71cf5378
+  depends:
+  - libopencv
+  - py-opencv
+  - python
+  - ros2-cv-bridge
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-image-geometry
+  - ros2-image-proc
+  - ros2-image-transport
+  - ros2-message-filters
+  - ros2-rclcpp
+  - ros2-rclcpp-components
+  - ros2-ros-workspace
+  - ros2-sensor-msgs
+  - ros2-stereo-msgs
+  - ros2-tf2
+  - ros2-tf2-eigen
+  - ros2-tf2-ros
+  - libcxx >=21
+  - __osx >=14.0
+  - numpy >=1.25,<3
+  - py-opencv >=5.0.0,<6.0a0
+  - python_abi 3.12.* *_cp312
+  - libopencv >=5.0.0,<5.0.1.0a0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: BSD-3-Clause
+  size: 372291
+  timestamp: 1791444281771
 - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-depthimage-to-laserscan-2.5.1-np2py312h8dd43da_25.conda
   sha256: ab4a29b93cdc5e8a424edfc63af1c35be719afbf9ef607baf4042ef752c97ef1
   md5: e6f4aad0ac27f20ec0b8b1ace09e9fa4
@@ -11081,6 +11221,37 @@ packages:
   license: Apache-2.0 OR BSD-3-Clause
   size: 80044
   timestamp: 1791437468159
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-image-proc-5.0.13-np2py312h8dd43da_25.conda
+  sha256: b85f2b9e53008b8149136da7faea905b50230869b7d130a8c1b57ffed22a2d5b
+  md5: ab71427d405f86b604151ba913b36987
+  depends:
+  - libopencv
+  - py-opencv
+  - python
+  - ros2-camera-calibration-parsers
+  - ros2-cv-bridge
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-geometry-msgs
+  - ros2-image-geometry
+  - ros2-image-transport
+  - ros2-rclcpp
+  - ros2-rclcpp-components
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-sensor-msgs
+  - ros2-tf2
+  - ros2-tf2-geometry-msgs
+  - ros2-tracetools-image-pipeline
+  - libcxx >=21
+  - __osx >=14.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - py-opencv >=5.0.0,<6.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - libopencv >=5.0.0,<5.0.1.0a0
+  license: BSD-3-Clause
+  size: 263632
+  timestamp: 1791441946210
 - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-image-tools-0.33.11-np2py312h8dd43da_25.conda
   sha256: 7f0269c1c57d5de401ee0777ada570c82a2c8fa8f4da05200e20c2f3dc0b525a
   md5: 4ec7dba3c9990b20fc3fefe32d0ffac0
@@ -15275,6 +15446,21 @@ packages:
   license: Apache-2.0
   size: 37048
   timestamp: 1791431462630
+- conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-tracetools-image-pipeline-5.0.13-np2py312h3d3361c_25.conda
+  sha256: 51dd84d10dd667d2ef0fb097e2a0983772e99dced1d8a94dd04ec9b2402bf4e6
+  md5: 99610f9632e57a0871a2fb8010796ef8
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - libcxx >=21
+  - __osx >=14.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 37478
+  timestamp: 1791431586324
 - conda: https://conda.anaconda.org/robostack-jazzy/osx-arm64/ros2-trajectory-msgs-5.3.8-np2py312h3d3361c_25.conda
   sha256: 1630e3b059739191d6f3ab8186706abbc883fac68d695464f9544897040a05ac
   md5: f9a4ef1b4be2e98ad54b8f953a23337d
@@ -15561,6 +15747,14 @@ packages:
   - pysocks>=1.5.6,!=1.5.7,<2.0 ; extra == 'socks'
   - backports-zstd>=1.0.0 ; python_full_version < '3.14' and extra == 'zstd'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/3f/48/770b7e475caf871f92b32766035e76da96aa074a9ca8da88970b3eeba557/mavsdk-3.17.4-py3-none-macosx_14_0_arm64.whl
+  name: mavsdk
+  version: 3.17.4
+  sha256: b2be501209410bc876a218eceb9ca2d0eb0e42a5d991da182c984a1a83de3fbc
+  requires_dist:
+  - protobuf>=6.32.1
+  - grpcio>=1.64.1
+  requires_python: '>=3.7'
 - pypi: https://files.pythonhosted.org/packages/41/ed/a9a6cb555299e264ba1ecee14b28925fb2011ae865518a8a31ad5b4adcd0/ultralytics_thop-2.2.7-py3-none-any.whl
   name: ultralytics-thop
   version: 2.2.7
@@ -15935,6 +16129,14 @@ packages:
   version: 3.0.4
   sha256: 0930db9bdc62d22944e10b066448bb65dc9abe9112880c7cab8da54db4284d5f
   requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/a7/a6/ea59e7fc4b80711aa1ca442346c377749495905a92b00eeaf8d4a1af6cd3/grpcio-1.86.1-cp312-cp312-macosx_11_0_universal2.whl
+  name: grpcio
+  version: 1.86.1
+  sha256: 949cfce36daa84449d7b2a65ef3972a0a24b185a4f0da7e673a4e6445d9d076a
+  requires_dist:
+  - typing-extensions~=4.12
+  - grpcio-tools>=1.86.1 ; extra == 'protobuf'
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl
   name: anyio
   version: 4.16.0

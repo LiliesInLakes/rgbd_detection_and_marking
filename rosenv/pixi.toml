@@ -11,14 +11,26 @@ python = "3.12.*"
 ros-jazzy-desktop = "*"
 ros-jazzy-ros-gz = "*"
 ros-jazzy-cv-bridge = "*"
+ros-jazzy-teleop-twist-keyboard = "*"
+
+ros-jazzy-image-proc = "*"
+ros-jazzy-depth-image-proc = "*"
+ros-jazzy-image-geometry = "*"
+ros-jazzy-message-filters = "*"
+ros-jazzy-vision-msgs = "*"
 colcon-common-extensions = "*"
 compilers = "*"
 cmake = "*"
 ninja = "*"
 ogre-next = ">=2.3.3,<3"
+ogre = ">=1.10.12.1,<2"
+git = "*"
 
 [activation.env]
 GZ_IP = "127.0.0.1"
+GZ_PARTITION = "px4"
 
 [pypi-dependencies]
 ultralytics = ">=8.4.255, <9"
+mavsdk = "*"
+

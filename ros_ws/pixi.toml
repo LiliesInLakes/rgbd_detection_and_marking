@@ -1,0 +1,17 @@
+[workspace]
+authors = ["Avni Agarwal <avniag27@gmail.com>"]
+channels = ['https://prefix.dev/robostack-jazzy', 'https://prefix.dev/conda-forge']
+name = "ros_ws"
+platforms = ['osx-arm64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+ros-jazzy-ros2run = ">=0.32.11,<0.33"
+python = ">=3.12.16,<3.13"
+pytorch = ">=2.15.0,<3"
+torchvision = ">=0.29.2,<0.30"
+
+[pypi-dependencies]
+ultralytics = ">=8.4.262, <9"
