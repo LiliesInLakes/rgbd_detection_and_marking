@@ -3,9 +3,6 @@ name = "rosenv"
 channels = ["robostack-jazzy", "conda-forge"]
 platforms = ["osx-arm64"]
 
-[system-requirements]
-macos = "14.0"
-
 [dependencies]
 python = "3.12.*"
 ros-jazzy-desktop = "*"
